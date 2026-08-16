@@ -1,0 +1,13 @@
+# Netlify deployment configuration for this concept-library repository.
+#
+# This repo hosts multiple independent website concepts under /concepts/.
+# There is no build step — each concept is static HTML/CSS/JS — so this
+# file only tells Netlify which folder to publish as the site root.
+#
+# Currently live: Concept 001 (Ridgeline Detail Co. — auto detailing &
+# pressure washing, Avon Park, FL). Do not move concept files to the repo
+# root to satisfy this config; update `publish` here instead when a
+# different concept should go live.
+
+[build]
+  publish = "concepts/001-auto-detailing-pressure-washing"
