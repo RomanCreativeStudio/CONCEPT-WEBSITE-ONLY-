@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#152018"/>
+      <stop offset="100%" stop-color="#0e1512"/>
+    </linearGradient>
+    <linearGradient id="tree" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4f9463"/>
+      <stop offset="100%" stop-color="#2f6b45"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <g opacity="0.5">
+    <path d="M120 630c0-140 90-230 90-320 0 90 90 180 90 320z" fill="url(#tree)"/>
+    <path d="M980 630c0-170 110-280 110-390 0 110 110 220 110 390z" fill="url(#tree)"/>
+  </g>
+  <path d="M600 120c40 46 74 84 74 124 0 20-9 36-24 46 15 10 24 26 24 46 0 38-33 68-74 68s-74-30-74-68c0-20 9-36 24-46-15-10-24-26-24-46 0-40 34-78 74-124z" fill="url(#tree)"/>
+  <rect x="583" y="404" width="34" height="66" rx="8" fill="#8a5a34"/>
+  <text x="600" y="530" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="54" font-weight="700" fill="#f5f6f2" letter-spacing="1">Prime Time Tree Service</text>
+  <text x="600" y="574" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" letter-spacing="3" fill="#d98a34">AVON PARK, FL &#183; PROFESSIONAL TREE CARE</text>
+</svg>

@@ -1,0 +1,9 @@
+# Prime Time Tree Service — Concept 002
+# NOTE: This concept's canonical/sitemap domain is a placeholder
+# (prime-time-tree-service.concept.example). Update to the real production
+# domain before go-live. See CONTENT_VERIFICATION.md.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://prime-time-tree-service.concept.example/sitemap.xml

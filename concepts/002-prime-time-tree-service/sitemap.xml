@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://prime-time-tree-service.concept.example/</loc><priority>1.0</priority></url>
+  <url><loc>https://prime-time-tree-service.concept.example/services/</loc><priority>0.9</priority></url>
+  <url><loc>https://prime-time-tree-service.concept.example/services/tree-removal/</loc><priority>0.8</priority></url>
+  <url><loc>https://prime-time-tree-service.concept.example/services/tree-trimming/</loc><priority>0.8</priority></url>
+  <url><loc>https://prime-time-tree-service.concept.example/services/tree-pruning/</loc><priority>0.8</priority></url>
+  <url><loc>https://prime-time-tree-service.concept.example/services/stump-removal/</loc><priority>0.8</priority></url>
+  <url><loc>https://prime-time-tree-service.concept.example/services/emergency-tree-service/</loc><priority>0.8</priority></url>
+  <url><loc>https://prime-time-tree-service.concept.example/services/tree-health-assessments/</loc><priority>0.8</priority></url>
+  <url><loc>https://prime-time-tree-service.concept.example/about/</loc><priority>0.6</priority></url>
+  <url><loc>https://prime-time-tree-service.concept.example/our-work/</loc><priority>0.7</priority></url>
+  <url><loc>https://prime-time-tree-service.concept.example/service-areas/</loc><priority>0.7</priority></url>
+  <url><loc>https://prime-time-tree-service.concept.example/faq/</loc><priority>0.6</priority></url>
+  <url><loc>https://prime-time-tree-service.concept.example/contact/</loc><priority>0.8</priority></url>
+</urlset>
