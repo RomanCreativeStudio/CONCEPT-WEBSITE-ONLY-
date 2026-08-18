@@ -1,0 +1,18 @@
+# Netlify deployment configuration for THIS concept only.
+#
+# This file is self-contained: `publish = "."` means "publish this folder
+# itself." It is read automatically when a Netlify site's "Base directory"
+# (Site settings > Build & deploy > Continuous deployment) is set to
+# concepts/002-prime-time-tree-service — Netlify resolves netlify.toml
+# relative to the Base directory, so this concept deploys correctly no
+# matter what else exists elsewhere in the repo, including other concepts.
+#
+# There is no build step — this concept is static HTML/CSS/JS — so no
+# [build] command is needed, only the publish directory.
+#
+# See ../../DEPLOYMENT.md for full setup instructions (creating a new
+# Netlify site pointed at this folder) and for why every concept ships
+# with its own copy of this file.
+
+[build]
+  publish = "."

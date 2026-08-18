@@ -1,0 +1,29 @@
+# Netlify deployment configuration for this concept-library repository.
+#
+# This repo hosts multiple independent website concepts under /concepts/.
+# There is no build step for any concept — each is static HTML/CSS/JS — so
+# this file only tells Netlify which folder to publish as the site root.
+#
+# IMPORTANT — this is a SINGLE-SITE FALLBACK, not the long-term mechanism.
+# A root netlify.toml can only ever declare ONE `publish` directory, which
+# means it can only serve ONE concept at a time. That limitation is exactly
+# what caused repeated 404s as new concepts were added (see DEPLOYMENT.md).
+#
+# The supported long-term pattern is one Netlify site PER CONCEPT, each
+# with its own "Base directory" set in that site's dashboard settings to
+# the concept's own folder (e.g. concepts/002-prime-time-tree-service).
+# When Base directory is set, Netlify reads netlify.toml from inside that
+# folder instead of this one — see concepts/<name>/netlify.toml in each
+# concept folder, and DEPLOYMENT.md for full setup steps.
+#
+# This root file exists only so that a Netlify site with NO Base directory
+# configured (building from the repo root) still resolves correctly instead
+# of 404ing. Do not move concept files to the repo root to satisfy this
+# config — update `publish` here (or, better, set up a per-concept site per
+# DEPLOYMENT.md) when a different concept should be the root fallback.
+#
+# Currently live via this fallback: Concept 002 (Prime Time Tree Service —
+# tree removal & tree care, Avon Park, FL).
+
+[build]
+  publish = "concepts/002-prime-time-tree-service"

@@ -46,6 +46,27 @@ Each concept should contain everything required for that concept:
 
 A concept should be independently understandable and should not depend on another concept's files unless explicitly instructed.
 
+## DEPLOYMENT CONFIGURATION (REQUIRED FOR EVERY CONCEPT)
+Every concept folder MUST include its own `netlify.toml`:
+
+```toml
+[build]
+  publish = "."
+```
+
+This makes the concept independently deployable as its own Netlify site
+(Base directory set to that concept's folder) without ever touching the
+root `netlify.toml` or any other concept's files. This is not optional —
+skipping it is what causes Netlify to 404 on a new concept. See
+`DEPLOYMENT.md` at the repo root for the full explanation and the
+Netlify dashboard steps to make a concept live.
+
+Do not "fix" a deployment issue by editing the root `netlify.toml` to
+point at a different concept — that only ever serves one concept at a
+time and breaks whichever one it was previously pointed at. Give the new
+concept its own `netlify.toml` and, when it needs a live URL, its own
+Netlify site instead.
+
 ## VERSIONING
 If I ask for a NEW concept, create a NEW folder.
 
@@ -72,3 +93,5 @@ Before finishing:
 - Confirm no existing concept was overwritten.
 - Confirm the new concept exists in its own folder.
 - Confirm the new concept's files are isolated from other concepts.
+- Confirm the new concept includes its own `netlify.toml` (see
+  DEPLOYMENT CONFIGURATION above).
