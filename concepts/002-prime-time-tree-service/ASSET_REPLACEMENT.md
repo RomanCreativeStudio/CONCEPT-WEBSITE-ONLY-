@@ -1,5 +1,34 @@
 # Asset Replacement — Concept 002: Prime Time Tree Service
 
+## Why this concept still uses placeholders, not real Prime Time photos
+
+Before this round of visual updates, the live site at
+`primetimetreeservice.com` was reviewed specifically to look for real
+photography that could be reused here. That investigation found:
+
+- Three of the service-card images on the live site are served from
+  `img1.wsimg.com/isteam/getty/{id}` — these are **Getty Images stock
+  photos**, licensed to Prime Time (via GoDaddy's Website Builder) for use
+  on that specific site only. Re-hosting Getty-licensed images on a
+  different site without a separate license is copyright infringement.
+- The hero background and the site's logo are served from a private,
+  account-specific GoDaddy asset path (`isteam/ip/{account-id}/...`).
+  These aren't publicly licensed for reuse either, and there's no way to
+  confirm from the outside whether they're the business's own photography
+  or additional uploaded stock — either way, Roman Creative Studio has no
+  license to copy them into a separate concept repo.
+- None of the live site's imagery is identifiable as an actual photograph
+  of a completed Prime Time job. It's decorative stock photography, not
+  work-proof photography — so there was no genuine "real work" imagery to
+  carry over even setting licensing aside.
+
+Per the project brief's own instruction ("if an image cannot legally or
+technically be reused directly, do not bypass restrictions — document it
+instead"), **no imagery was downloaded or embedded from the live site.**
+This concept continues to use clearly labeled, non-photographic
+placeholders (below), which is more honest than silently reusing licensed
+stock photography would have been.
+
 This concept uses **no external photography or stock imagery**. Every
 visual is either an inline SVG (icons, logo mark, favicon, service-area
 diagram) or a CSS gradient "swatch" panel standing in for a photograph.
@@ -41,3 +70,18 @@ All icons (phone, WhatsApp, Facebook, service icons, UI chevrons/arrows,
 etc.) are original inline SVGs created for this concept. No third-party
 icon library or CDN is used, keeping the site dependency-free. These can
 be kept as-is or swapped for brand-specific iconography if desired.
+
+## Options once the client approves the project
+
+1. **Best option:** the owner provides real photos of completed jobs,
+   the crew, and equipment. This is the only way to get genuine work-proof
+   imagery — the live site doesn't have any to begin with.
+2. **Faster interim option:** Roman Creative Studio independently
+   purchases a properly licensed stock photo set (e.g. a new Getty/Adobe
+   Stock/Unsplash-license license obtained directly by RCS, not copied
+   from the live site) to replace the CSS placeholders sooner, clearly
+   still labeled as stock rather than presented as real completed work.
+3. **Not an option:** copying any image currently on
+   `primetimetreeservice.com`, including its Getty-sourced service-card
+   photos, its hero background, or its logo file — none of those are
+   licensed for use outside that specific site.

@@ -94,6 +94,38 @@ input, select, textarea { font: inherit; color: inherit; }
 }
 .skip-link:focus { left: 0; }
 
+/* ---------- Concept disclaimer strip ---------- */
+.concept-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem 0.7rem;
+  padding: 0.55rem 1.25rem;
+  background: var(--color-bg-alt);
+  color: rgba(245, 246, 242, 0.8);
+  font-size: 0.78rem;
+  text-align: center;
+  border-bottom: 1px solid var(--color-border-dark);
+}
+.concept-strip-badge {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  color: var(--color-bg);
+  background: var(--color-accent-light);
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+}
+.concept-strip-text { max-width: 720px; }
+@media (max-width: 560px) {
+  .concept-strip { font-size: 0.72rem; padding: 0.5rem 1rem; }
+}
+
 .container {
   width: 100%;
   max-width: var(--container-w);

@@ -144,3 +144,30 @@ concept could go live:
 7. Replace the placeholder canonical/OG/sitemap domain
    (`prime-time-tree-service.concept.example`) with the real production
    domain.
+
+## Update: RCS Concept Design Branding & Imagery Review
+
+A follow-up pass reviewed the live site specifically for real photography
+to bring into this concept, and made the concept's "this is a demo, not
+the live site" framing more visible:
+
+- **Imagery review:** the live site's photography was inspected and found
+  to be licensed Getty Images stock (used on several service cards) plus
+  privately-hosted GoDaddy assets (hero background, logo) — none of it
+  reusable here without a license, and none of it genuine photography of
+  completed Prime Time jobs to begin with. No images were copied from the
+  live site. See `ASSET_REPLACEMENT.md` for the full finding and options
+  going forward. The concept continues to use clearly labeled,
+  non-photographic placeholders.
+- **RCS Concept Design branding:** every page now carries a slim
+  disclaimer strip at the very top ("RCS Concept Design — a website
+  concept for Prime Time Tree Service, created by Roman Creative Studio —
+  not the live Prime Time Tree Service website") and an updated footer
+  credit line reading "RCS Concept Design — a website concept by Roman
+  Creative Studio for Prime Time Tree Service." Prime Time Tree Service
+  remains the primary brand throughout the header, hero, and all page
+  content; the RCS attribution is scoped to framing this as a concept
+  pitch, not as if RCS were the business being advertised.
+- No business information, services, service areas, testimonials,
+  certifications, hours, or emergency-service claims were changed in this
+  pass — this remains a visual/branding update only, per the brief.

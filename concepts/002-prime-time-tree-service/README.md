@@ -87,7 +87,13 @@ contractor feel rather than a generic template look.
   placeholder domain (`prime-time-tree-service.concept.example`) since
   this concept does not control the real `primetimetreeservice.com`
   domain — replace before go-live.
+- The live site's own imagery (Getty stock photos + private GoDaddy
+  assets) was reviewed but is not licensed for reuse here — see
+  `ASSET_REPLACEMENT.md` for the finding and what to do instead.
+- Every page carries a visible disclaimer strip and footer credit marking
+  this as an RCS concept pitch, not the live Prime Time Tree Service site.
 
 ## Attribution
 
-Website Concept by **Roman Creative Studio**.
+RCS Concept Design — a website concept by **Roman Creative Studio** for
+Prime Time Tree Service.
