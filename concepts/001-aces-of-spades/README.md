@@ -1,22 +1,27 @@
-# Aces Of Spades — Concept 001
+# Ace Of Fades — Concept 001
 
 RCS Concept Design by Roman Creative Studio.
 
 **This is a concept/demonstration website only. It is NOT a live production
-site for Aces Of Spades.** No real booking system, payment processor, or
+site for Ace Of Fades.** No real booking system, payment processor, or
 Square integration is connected. No business facts (address, phone, hours,
 pricing, owner biography, reviews, social accounts) have been invented —
 every unknown is shown as a clearly labeled placeholder.
 
 ## What this is
 
-A single-page concept site showing how Aces Of Spades could present itself
+A single-page concept site showing how Ace Of Fades could present itself
 online: hero, services with sample/concept pricing, a concept booking-flow
 UI, a "why choose us" section, a barber bio placeholder, a portfolio
 gallery of placeholders, a concept merch section, sample testimonial
 layout, and a contact section with placeholder business info.
 
 ## Structure
+
+Note: the concept folder is still named `001-aces-of-spades` (its original
+working name) per the repository's concept-numbering rules — folders are
+not renamed after creation. All on-page branding now correctly reads
+**Ace Of Fades**.
 
 ```
 001-aces-of-spades/
